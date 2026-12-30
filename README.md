@@ -84,6 +84,14 @@ Use the `SessionBlock` component in the programme section.
 - GitHub Actions for CI/CD
 - GitHub Pages for hosting
 
+## Brand assets
+
+Approved Sapienza Macro Days files for signage and print live in `public/brand/`:
+
+- `sapienza-macro-days-stacked.png` — stacked lockup
+- `sapienza-macro-days-reversed-band.png` — reversed horizontal lockup
+- `sm-mark.svg` — vector SM mark
+
 ## Organizers
 
 - Cristiano Cantore (Sapienza University of Rome)

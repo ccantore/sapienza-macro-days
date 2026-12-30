@@ -22,6 +22,13 @@ function isActive(href: string): boolean {
   <div class="container">
     <div class="header__inner">
       <a href={baseUrl} class="header__logo">
+        <img
+          src={`${baseUrl}brand/sm-mark.svg`}
+          alt=""
+          class="header__logo-mark"
+          width="62"
+          height="32"
+        >
         <span class="header__logo-text">Sapienza Macro Days</span>
       </a>
       
@@ -70,6 +77,14 @@ function isActive(href: string): boolean {
     display: flex;
     align-items: center;
     gap: var(--space-sm);
+    min-width: 0;
+  }
+
+  .header__logo-mark {
+    display: block;
+    height: 32px;
+    width: auto;
+    flex-shrink: 0;
   }
   
   .header__logo-text {
@@ -165,6 +180,14 @@ function isActive(href: string): boolean {
     .header__nav-link {
       display: block;
       padding: var(--space-md);
+    }
+
+    .header__logo-text {
+      font-size: 1.05rem;
+    }
+
+    .header__logo-mark {
+      height: 28px;
     }
   }
 </style>

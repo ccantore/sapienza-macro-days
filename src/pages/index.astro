@@ -90,6 +90,13 @@ const discussants = [
     <div class="hero__background"></div>
     <div class="container">
       <div class="hero__content">
+        <img
+          src={`${baseUrl}images/sm-mark-light.svg`}
+          alt=""
+          class="hero__mark"
+          width="148"
+          height="77"
+        >
         <p class="hero__edition">Third Edition</p>
         <h1 class="hero__title">Sapienza Macro Days</h1>
         <p class="hero__subtitle">Annual Macroeconomics Workshop</p>
@@ -126,6 +133,13 @@ const discussants = [
   <section class="section" id="about">
     <div class="container container--narrow">
       <h2 class="section-title">About the Workshop</h2>
+      <img
+        src={`${baseUrl}images/logo-stacked.png`}
+        alt="Sapienza Macro Days — Annual Macroeconomics Workshop"
+        class="about__logo"
+        width="360"
+        height="280"
+      >
       <div class="about__content">
         <p>
           <strong>Sapienza Macro Days</strong> is an annual workshop bringing together leading researchers 
@@ -417,6 +431,13 @@ const discussants = [
     max-width: 800px;
     margin: 0 auto;
   }
+
+  .hero__mark {
+    display: block;
+    width: 148px;
+    height: auto;
+    margin: 0 auto var(--space-lg);
+  }
   
   .hero__edition {
     display: inline-block;
@@ -484,6 +505,13 @@ const discussants = [
   }
   
   /* About Section */
+  .about__logo {
+    display: block;
+    width: min(360px, 100%);
+    height: auto;
+    margin: 0 auto var(--space-xl);
+  }
+
   .about__content {
     text-align: center;
     font-size: 1.1rem;
@@ -674,6 +702,10 @@ const discussants = [
       padding: var(--space-3xl) 0;
     }
     
+    .hero__mark {
+      width: 120px;
+    }
+
     .hero__title {
       font-size: 2.5rem;
     }
